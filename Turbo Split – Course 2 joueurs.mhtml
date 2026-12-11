@@ -1,0 +1,167 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: file:///home/chronos/u-411fcf10dba6a2b72d2275a96379a05d5c544f63/MyFiles/perso/code/jeu%20video/racing/V1.html
+Subject: =?utf-8?Q?Turbo=20Split=20=E2=80=93=20Course=202=20joueurs?=
+Date: Fri, 11 Dec 2026 09:22:52 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--SuTtpl69zIYT8MmjoR9LBNne405Wqe45MVfvqIBfuW----"
+
+
+------MultipartBoundary--SuTtpl69zIYT8MmjoR9LBNne405Wqe45MVfvqIBfuW----
+Content-Type: text/html
+Content-ID: <frame-E4E2C1FD4F2091A0151E57D2F1652112@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///home/chronos/u-411fcf10dba6a2b72d2275a96379a05d5c544f63/MyFiles/perso/code/jeu%20video/racing/V1.html
+
+<!DOCTYPE html><html lang=3D"fr"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-16cb8fed-d5d1-4992-8e83-3450a641101f@mhtml.blink" /><t=
+itle>Turbo Split =E2=80=93 Course 2 joueurs</title>
+<meta name=3D"claude:search" content=3D"Jeu de course automobile en 3D (tro=
+isi=C3=A8me personne, capot ou int=C3=A9rieur), jouable =C3=A0 1 ou 2 joueu=
+rs en =C3=A9cran partag=C3=A9 sur le m=C3=AAme clavier. Circuits inspir=C3=
+=A9s du N=C3=BCrburgring Nordschleife et du Mans, voitures personnalisables=
+, collisions, plusieurs cam=C3=A9ras et qualit=C3=A9 r=C3=A9glable pour PC =
+peu puissants. Mode drift avec score et circuits de rallye (terre, neige, s=
+able). Multijoueur en ligne par lien d=E2=80=99invitation. Physique facile =
+=C3=A0 prendre en main.">
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1,=
+ viewport-fit=3Dcover">
+</head><body>
+<canvas id=3D"c" width=3D"1536" height=3D"826"></canvas><canvas id=3D"h" st=
+yle=3D"pointer-events:none" width=3D"1536" height=3D"826"></canvas>
+<div id=3D"menu" style=3D"display: none;"><div class=3D"card"><h1>=F0=9F=8F=
+=81 Turbo Split</h1>
+<div class=3D"row">
+<label>Mode<select id=3D"mode"><option value=3D"1">1 joueur</option><option=
+ value=3D"2" selected=3D"">2 joueurs (=C3=A9cran partag=C3=A9)</option></se=
+lect></label>
+<label>Circuit<select id=3D"trk"><option value=3D"0">N=C3=BCrburgring Nords=
+chleife (trac=C3=A9 GPS r=C3=A9el)</option><option value=3D"1">Le Mans =E2=
+=80=93 Circuit de la Sarthe (reconstitu=C3=A9)</option><option value=3D"2">=
+Fun Ring (circuit rapide)</option><option value=3D"3">Rallye For=C3=AAt (te=
+rre)</option><option value=3D"4">Rallye Neige (hiver)</option><option value=
+=3D"5">Rallye D=C3=A9sert (sable)</option></select></label>
+<label>Tours<input id=3D"laps" type=3D"number" min=3D"1" max=3D"20" value=
+=3D"3" style=3D"width:70px"></label>
+<label>Adversaires IA<input id=3D"nai" type=3D"number" min=3D"0" max=3D"6" =
+value=3D"3" style=3D"width:90px"></label>
+<label>Qualit=C3=A9<select id=3D"q"><option value=3D"0">Basse (PC faible)</=
+option><option value=3D"1" selected=3D"">Moyenne</option><option value=3D"2=
+">=C3=89lev=C3=A9e</option></select></label></div>
+<div class=3D"row"><label>Aide =C3=A0 la conduite<select id=3D"as"><option =
+value=3D"0" selected=3D"">Facile (arcade)</option><option value=3D"1">Norma=
+l</option><option value=3D"2">Expert</option></select></label><label>Mode d=
+e jeu<select id=3D"gm"><option value=3D"0" selected=3D"">Course</option><op=
+tion value=3D"1">Drift (score, 2 min)</option><option value=3D"2">Hyper vit=
+esse</option><option value=3D"3">Combat (canon, carapaces)</option></select=
+></label><label>Niveau IA<select id=3D"lv"><option value=3D"0">D=C3=A9butan=
+t</option><option value=3D"1">Normal</option><option value=3D"2" selected=
+=3D"">Expert</option><option value=3D"3">Pro</option></select></label><labe=
+l style=3D"flex-direction:row;align-items:center;gap:6px"><input type=3D"ch=
+eckbox" id=3D"dmg">D=C3=A9g=C3=A2ts sur les v=C3=A9hicules</label></div><di=
+v class=3D"row" id=3D"cfg"><fieldset id=3D"f1"><legend>Voiture J1</legend><=
+label>Mod=C3=A8le<select id=3D"pr1"><option value=3D"0">GT Turbo</option><o=
+ption value=3D"1">Proto LMP</option><option value=3D"2">Drift 90s</option><=
+option value=3D"3">Muscle V8</option><option value=3D"4">Compacte GTI</opti=
+on><option value=3D"5">Formule 1</option><option value=3D"6">F1 Classique</=
+option></select></label><label>Couleur<input type=3D"color" id=3D"co1"></la=
+bel>
+<label>Puissance <span id=3D"v1p">300</span> kW<input type=3D"range" id=3D"=
+pw1" min=3D"120" max=3D"800" step=3D"10"></label>
+<label>Adh=C3=A9rence <span id=3D"v1g">2</span><input type=3D"range" id=3D"=
+gr1" min=3D"0.9" max=3D"2.2" step=3D"0.05"></label>
+<label>Masse <span id=3D"v1m">800</span> kg<input type=3D"range" id=3D"ms1"=
+ min=3D"800" max=3D"2200" step=3D"50"></label></fieldset><fieldset id=3D"f2=
+"><legend>Voiture J2</legend><label>Mod=C3=A8le<select id=3D"pr2"><option v=
+alue=3D"0">GT Turbo</option><option value=3D"1">Proto LMP</option><option v=
+alue=3D"2">Drift 90s</option><option value=3D"3">Muscle V8</option><option =
+value=3D"4">Compacte GTI</option><option value=3D"5">Formule 1</option><opt=
+ion value=3D"6">F1 Classique</option></select></label><label>Couleur<input =
+type=3D"color" id=3D"co2"></label>
+<label>Puissance <span id=3D"v2p">300</span> kW<input type=3D"range" id=3D"=
+pw2" min=3D"120" max=3D"800" step=3D"10"></label>
+<label>Adh=C3=A9rence <span id=3D"v2g">2</span><input type=3D"range" id=3D"=
+gr2" min=3D"0.9" max=3D"2.2" step=3D"0.05"></label>
+<label>Masse <span id=3D"v2m">800</span> kg<input type=3D"range" id=3D"ms2"=
+ min=3D"800" max=3D"2200" step=3D"50"></label></fieldset></div>
+<p class=3D"hint"><b>J1</b> : Z Q S D (acc=C3=A9l=C3=A9rer, freiner, tourne=
+r), Espace =3D frein =C3=A0 main, C =3D cam=C3=A9ra, R =3D remise en piste.=
+<br><b>J2</b> : fl=C3=A8ches, Entr=C3=A9e =3D frein =C3=A0 main, Maj droite=
+ =3D cam=C3=A9ra, Retour arri=C3=A8re =3D remise en piste.<br>=C3=89chap =
+=3D pause / menu (la qualit=C3=A9 se change en direct).<br><b>Combat</b> : =
+J1 E =3D canon, F =3D carapace ; J2 Ctrl droite =3D canon, Alt Gr =3D carap=
+ace. Les rampes et les plaques jaunes (boost) apparaissent en Combat et en =
+Hyper vitesse. Sur un clavier, certaines combinaisons de touches peuvent se=
+ bloquer =C3=A0 deux joueurs.</p>
+<fieldset id=3D"onl"><legend>=F0=9F=8C=90 En ligne</legend>
+<div class=3D"row"><label>Pseudo<input id=3D"nick" maxlength=3D"14" value=
+=3D"Pilote"></label><label>Session<select id=3D"vis"><option value=3D"1">Pu=
+blique (list=C3=A9e)</option><option value=3D"0">Priv=C3=A9e (lien seulemen=
+t)</option></select></label><button id=3D"mk" type=3D"button" disabled=3D""=
+>Cr=C3=A9er une session</button></div>
+<div id=3D"ost" class=3D"hint">En ligne indisponible ici : ouvre le lien de=
+puis claude.ai, connect=C3=A9, avec acc=C3=A8s =C3=A0 l=E2=80=99artefact.</=
+div><div id=3D"olist" class=3D"hint"></div>
+<div id=3D"opl" class=3D"hint"></div></fieldset>
+<div class=3D"row"><button id=3D"go">Lancer la course</button><button id=3D=
+"res">Reprendre</button></div></div></div>
+
+</body></html>
+------MultipartBoundary--SuTtpl69zIYT8MmjoR9LBNne405Wqe45MVfvqIBfuW----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-16cb8fed-d5d1-4992-8e83-3450a641101f@mhtml.blink
+
+@charset "utf-8";
+
+:root { --bg: #eef0f3; --fg: #16181d; --card: #fff; --ac: #e5322d; --bd: #c=
+9ccd3; box-sizing: border-box; padding-top: env(safe-area-inset-top,0px); p=
+adding-bottom: env(safe-area-inset-bottom,0px); }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme=3D"light"]) { --bg: #101216; --fg: #eceef2; --card:=
+ #1b1e25; --bd: #363a45; }
+}
+
+:root[data-theme=3D"dark"] { --bg: #101216; --fg: #eceef2; --card: #1b1e25;=
+ --bd: #363a45; }
+
+html, body { height: 100%; margin: 0px; background: var(--bg); color: var(-=
+-fg); font: 14px system-ui, sans-serif; overflow: hidden; }
+
+canvas { position: fixed; inset: 0px; width: 100%; height: 100%; }
+
+#menu { position: fixed; inset: 0px; overflow: auto; background: rgba(0, 0,=
+ 0, 0.55); display: flex; padding: 12px; }
+
+.card { margin: auto; background: var(--card); border: 1px solid var(--bd);=
+ border-radius: 12px; padding: 18px; max-width: 760px; width: 100%; }
+
+h1 { margin: 0px 0px 10px; font-size: 22px; }
+
+.row { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0px; }
+
+label { display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
+
+select, input { font: inherit; padding: 5px; background: var(--bg); color: =
+var(--fg); border: 1px solid var(--bd); border-radius: 6px; }
+
+input[type=3D"color"] { padding: 0px; height: 30px; width: 60px; }
+
+input[type=3D"range"] { padding: 0px; }
+
+fieldset { border: 1px solid var(--bd); border-radius: 8px; flex: 1 1 0%; m=
+in-width: 230px; display: flex; flex-direction: column; gap: 6px; }
+
+button { font-style: inherit; font-variant: inherit; font-stretch: inherit;=
+ font-size: inherit; line-height: inherit; font-family: inherit; font-optic=
+al-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-=
+feature-settings: inherit; font-variation-settings: inherit; font-language-=
+override: inherit; font-weight: 700; padding: 10px 18px; border: 0px; borde=
+r-radius: 8px; background: var(--ac); color: rgb(255, 255, 255); cursor: po=
+inter; }
+
+.hint { font-size: 12px; opacity: 0.8; line-height: 1.5; }
+------MultipartBoundary--SuTtpl69zIYT8MmjoR9LBNne405Wqe45MVfvqIBfuW------
